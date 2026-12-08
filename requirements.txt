@@ -1,0 +1,5 @@
+# pyvalhalla ships the Valhalla tile builder. Keep it on the same minor as the app's engine
+# (valhalla-mobile 0.6.6 = Valhalla 3.9.2); tiles are compatible across 3.9.x.
+pyvalhalla==3.9.3
+osmium==4.*
+shapely==2.*

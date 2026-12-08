@@ -1,0 +1,7 @@
+{
+  "id": "telangana",
+  "name": "Telangana",
+  "extract": "https://download.openstreetmap.fr/extracts/asia/india/telangana-latest.osm.pbf",
+  "district_admin_level": 5,
+  "buses": "reclaimchennai/tgsrtc"
+}

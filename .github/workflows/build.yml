@@ -1,0 +1,119 @@
+name: Build offline data
+
+# Weekly: refresh the TGSRTC bus timetable (only rebuilt when reclaim.city's feed changed).
+# Monthly (first run of a month) or on demand: rebuild maps plan + routing + search packs from OSM.
+on:
+  schedule:
+    - cron: '17 21 * * 0'   # Sunday 21:17 UTC = Monday 02:47 IST
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 'Rebuild routing + search packs from OSM even if this month already has them'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-data
+  cancel-in-progress: false
+
+env:
+  STATE: telangana
+  STATE_NAME: Telangana
+  EXTRACT: https://download.openstreetmap.fr/extracts/asia/india/telangana-latest.osm.pbf
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install -r requirements.txt
+
+      - name: Decide what to build
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="state-${STATE}-$(date -u +%Y.%m)"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          if [ "${{ inputs.full }}" = "true" ] || ! gh release view "$TAG" >/dev/null 2>&1; then
+            echo "full=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "full=false" >> "$GITHUB_OUTPUT"
+          fi
+          git clone -q --depth 1 https://github.com/reclaimchennai/tgsrtc work/tgsrtc
+          REV=$(git -C work/tgsrtc rev-parse --short HEAD)
+          OLD=$(python3 -c "import json;print(json.load(open('manifest.json')).get('states',{}).get('$STATE',{}).get('bus',{}).get('source_rev',''))" 2>/dev/null || true)
+          echo "rev=$REV" >> "$GITHUB_OUTPUT"
+          if [ "$REV" != "$OLD" ] || [ "$(cat "$GITHUB_OUTPUT" | grep -c 'full=true')" = "1" ]; then echo "bus=true" >> "$GITHUB_OUTPUT"; else echo "bus=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Bus timetable
+        if: steps.plan.outputs.bus == 'true'
+        run: |
+          mkdir -p out
+          python3 scripts/build_bus.py work/tgsrtc/data/tgsrtc-gtfs.zip "out/bus-$(date -u +%Y%m%d).tsv.gz" --source-rev "${{ steps.plan.outputs.rev }}"
+
+      - name: OSM extract + districts
+        if: steps.plan.outputs.full == 'true'
+        run: |
+          mkdir -p work out
+          curl -fsSL -o work/state.osm.pbf "$EXTRACT"
+          python3 scripts/districts.py work/state.osm.pbf work/districts.geojson
+          cp work/districts.geojson "states/${STATE}/districts.geojson"
+
+      - name: Map download plan (OpenFreeMap limits)
+        if: steps.plan.outputs.full == 'true'
+        run: python3 scripts/build_maps.py work/districts.geojson out/maps.json
+
+      - name: Routing packs (Valhalla)
+        if: steps.plan.outputs.full == 'true'
+        run: python3 scripts/build_routing.py work/state.osm.pbf work/districts.geojson out --work work/valhalla
+
+      - name: Check routes (left-hand traffic, walk never longer than car)
+        if: steps.plan.outputs.full == 'true'
+        run: python3 scripts/check_routes.py work/valhalla
+
+      - name: Search packs (SQLite FTS5)
+        if: steps.plan.outputs.full == 'true'
+        run: python3 scripts/build_search.py work/state.osm.pbf work/districts.geojson out
+
+      - name: Publish release assets
+        if: steps.plan.outputs.full == 'true' || steps.plan.outputs.bus == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ steps.plan.outputs.tag }}"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "${STATE_NAME} $(date -u +%Y-%m)" \
+            --notes "Offline map plan, routing and search packs for ${STATE_NAME}, plus the TGSRTC bus timetable. ODbL 1.0 · © OpenStreetMap contributors · TGSRTC / reclaim.city."
+          shopt -s nullglob
+          files=(out/*.tar.gz out/*.db.gz out/bus-*.tsv.gz)
+          [ ${#files[@]} -gt 0 ] && gh release upload "$TAG" "${files[@]}" --clobber
+          # keep only the newest bus file in this release
+          for old in $(gh release view "$TAG" --json assets -q '.assets[].name' | grep '^bus-' | sort | head -n -1); do
+            gh release delete-asset "$TAG" "$old" -y
+          done
+
+      - name: Manifest
+        run: |
+          BUS=$(ls out/bus-*.tsv.gz 2>/dev/null | tail -1 || true)
+          OSM_DATE=$(date -u +%Y-%m-%d)
+          ARGS=(--repo "$GITHUB_REPOSITORY" --state "$STATE" --name "$STATE_NAME" --tag "${{ steps.plan.outputs.tag }}" --out out --districts "states/${STATE}/districts.geojson")
+          [ -n "$BUS" ] && ARGS+=(--bus "$BUS" --bus-tag "${{ steps.plan.outputs.tag }}")
+          [ "${{ steps.plan.outputs.full }}" = "true" ] && ARGS+=(--osm-date "$OSM_DATE")
+          python3 scripts/build_manifest.py "${ARGS[@]}"
+
+      - name: Commit manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json states/
+          git commit -m "data: ${{ steps.plan.outputs.tag }} $(date -u +%Y-%m-%d)" || exit 0
+          git push

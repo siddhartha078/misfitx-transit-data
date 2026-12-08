@@ -1,0 +1,1387 @@
+{
+ "schema": 1,
+ "repo": "siddhartha078/misfitx-transit-data",
+ "checked": "2026-12-08T08:17:19+00:00",
+ "about": "Offline data for misfitx's transit. Packs: ODbL 1.0, © OpenStreetMap contributors; bus timetable © TGSRTC / reclaim.city (ODbL 1.0).",
+ "states": {
+  "telangana": {
+   "name": "Telangana",
+   "bus": {
+    "file": "bus-20261208.tsv.gz",
+    "bytes": 837409,
+    "sha256": "4ac23f56f8c2cc72cdb731801fec0facf5b23cfabcfed0de72246fa0385bc431",
+    "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/bus-20261208.tsv.gz",
+    "built": "2026-12-08",
+    "source_rev": "a53ab2a",
+    "trips": 56977,
+    "version": "2026-12-08-a53ab2a"
+   },
+   "tag": "state-telangana-2026.12",
+   "built": "2026-12-08T08:17:19+00:00",
+   "osm_date": "2026-12-08",
+   "routing_base": {
+    "file": "routing-base.tar.gz",
+    "bytes": 15043905,
+    "sha256": "f86d1cc693bed886ce7b1f10443e89f48cf87629922898d237ab5fed26e928b2",
+    "tiles": 23,
+    "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-base.tar.gz"
+   },
+   "overview": {
+    "bbox": [
+     77.2366,
+     15.8365,
+     81.3226,
+     19.9173
+    ],
+    "minz": 5,
+    "maxz": 11,
+    "tiles": 846
+   },
+   "map_source": "https://tiles.openfreemap.org/planet",
+   "districts": [
+    {
+     "id": "adilabad",
+     "name": "Adilabad",
+     "name_te": "ఆదిలాబాద్",
+     "bbox": [
+      78.1587,
+      19.1728,
+      78.9778,
+      19.9173
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.1587,
+         19.1728,
+         78.9778,
+         19.9173
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1941
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-adilabad.tar.gz",
+      "bytes": 1948137,
+      "sha256": "21b55e275ff45612eb75cebe2940a2e6e8d677bc0e880c3aa7718725dbe48f59",
+      "tiles": 13,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-adilabad.tar.gz"
+     },
+     "search": {
+      "file": "search-adilabad.db.gz",
+      "bytes": 86600,
+      "sha256": "1fface345f1d3765670a5fffae39a0b43da732d14688398cd93b172c10314f4e",
+      "places": 1805,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-adilabad.db.gz"
+     }
+    },
+    {
+     "id": "bhadradri-kothagudem",
+     "name": "Bhadradri Kothagudem",
+     "name_te": "భద్రాద్రి కొత్తగూడెం",
+     "bbox": [
+      80.2021,
+      17.1907,
+      81.3226,
+      18.2406
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         80.2021,
+         17.1907,
+         80.7624,
+         18.2406
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1806
+       },
+       {
+        "bbox": [
+         80.7624,
+         17.1907,
+         81.3226,
+         18.2406
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1904
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-bhadradri-kothagudem.tar.gz",
+      "bytes": 2251485,
+      "sha256": "408dd8b5181cf1aeedf9138a27078492ee8faa559a0127b30d035fe8d9495890",
+      "tiles": 19,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-bhadradri-kothagudem.tar.gz"
+     },
+     "search": {
+      "file": "search-bhadradri-kothagudem.db.gz",
+      "bytes": 120821,
+      "sha256": "3a7ca926d4dec4ebb218192c2a6a5ecd2c6a8ee3274f376661ed8635c0a8927e",
+      "places": 2379,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-bhadradri-kothagudem.db.gz"
+     }
+    },
+    {
+     "id": "hanumakonda",
+     "name": "Hanumakonda",
+     "name_te": "హనుమకొండ",
+     "bbox": [
+      79.2282,
+      17.7862,
+      79.8547,
+      18.2792
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         79.2282,
+         17.7862,
+         79.8547,
+         18.2792
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1049
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-hanumakonda.tar.gz",
+      "bytes": 5684006,
+      "sha256": "74777fd816c2c0d72c3897412fd1ad79e9cada373015b39d987ba5a45b120e4a",
+      "tiles": 8,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-hanumakonda.tar.gz"
+     },
+     "search": {
+      "file": "search-hanumakonda.db.gz",
+      "bytes": 125494,
+      "sha256": "fa82010c6951ce838076ecf130c5071f539e9acef72200b865517975048d7953",
+      "places": 2235,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-hanumakonda.db.gz"
+     }
+    },
+    {
+     "id": "hyderabad",
+     "name": "Hyderabad",
+     "name_te": "హైదరాబాదు",
+     "bbox": [
+      78.382,
+      17.2932,
+      78.5562,
+      17.4843
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.382,
+         17.2932,
+         78.5562,
+         17.4843
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 148
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-hyderabad.tar.gz",
+      "bytes": 17834375,
+      "sha256": "2145ed4b89929f6aa17c1c76cf1981aa3fafd2506f2a04d37c9931495243b56f",
+      "tiles": 2,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-hyderabad.tar.gz"
+     },
+     "search": {
+      "file": "search-hyderabad.db.gz",
+      "bytes": 545412,
+      "sha256": "d4bc15cbc0262fd6186b964e147d05e55e3795d816d404ff35e79c6fa241d58a",
+      "places": 9218,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-hyderabad.db.gz"
+     }
+    },
+    {
+     "id": "jagtial",
+     "name": "Jagtial",
+     "name_te": "జగిత్యాల",
+     "bbox": [
+      78.5204,
+      18.5629,
+      79.2977,
+      19.0798
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.5204,
+         18.5629,
+         79.2977,
+         19.0798
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1327
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-jagtial.tar.gz",
+      "bytes": 1942746,
+      "sha256": "bfc0f9db3b3c14d33535cd0e52ddcedb816f6cc0c9a37ec67cf7b04523b3c770",
+      "tiles": 10,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-jagtial.tar.gz"
+     },
+     "search": {
+      "file": "search-jagtial.db.gz",
+      "bytes": 69187,
+      "sha256": "d49419f538048bcac8b87dead1c0abe59d8078abd9d12a25fa6e121a976ab9b3",
+      "places": 1296,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-jagtial.db.gz"
+     }
+    },
+    {
+     "id": "jangaon",
+     "name": "Jangaon",
+     "name_te": "జనగాం",
+     "bbox": [
+      78.8664,
+      17.4917,
+      79.5411,
+      18.0017
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.8664,
+         17.4917,
+         79.5411,
+         18.0017
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1154
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-jangaon.tar.gz",
+      "bytes": 5815783,
+      "sha256": "192aedbe37899f6cccfcca75b3e46236f897e1d18875e32071ef9b72526c4a5f",
+      "tiles": 11,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-jangaon.tar.gz"
+     },
+     "search": {
+      "file": "search-jangaon.db.gz",
+      "bytes": 55139,
+      "sha256": "6181f661103fcad3d40f29e2382a98b34c0bd93cb0e1e7de40a67c062cdfeb2d",
+      "places": 994,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-jangaon.db.gz"
+     }
+    },
+    {
+     "id": "jayashankar-bhupalapally",
+     "name": "Jayashankar Bhupalapally",
+     "name_te": "జయశంకర్ భూపాలపల్లి",
+     "bbox": [
+      79.5591,
+      18.1567,
+      80.3459,
+      18.8684
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         79.5591,
+         18.1567,
+         80.3459,
+         18.8684
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1775
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-jayashankar-bhupalapally.tar.gz",
+      "bytes": 2315349,
+      "sha256": "9ed2dfeca64c285cb3a91558a6c5c5bd07f05d520efc26011910167831feefaa",
+      "tiles": 11,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-jayashankar-bhupalapally.tar.gz"
+     },
+     "search": {
+      "file": "search-jayashankar-bhupalapally.db.gz",
+      "bytes": 38997,
+      "sha256": "3208a8f2488338bef544374c19dd5334172802834a8c782533181d69620d1eed",
+      "places": 756,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-jayashankar-bhupalapally.db.gz"
+     }
+    },
+    {
+     "id": "jogulamba-gadwal",
+     "name": "Jogulamba Gadwal",
+     "name_te": "జోగులాంబ గద్వాల",
+     "bbox": [
+      77.4863,
+      15.8365,
+      78.2531,
+      16.3631
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.4863,
+         15.8365,
+         78.2531,
+         16.3631
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1281
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-jogulamba-gadwal.tar.gz",
+      "bytes": 1007787,
+      "sha256": "29a6d8e2139da61a493d8a10f7966f78eb9ef2284fbf3c482a6e45d365041bb8",
+      "tiles": 11,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-jogulamba-gadwal.tar.gz"
+     },
+     "search": {
+      "file": "search-jogulamba-gadwal.db.gz",
+      "bytes": 49424,
+      "sha256": "f8c069ec8b580a70eb1891161c913eb54f5a5ec506c243ccd947567ee6eeafdc",
+      "places": 840,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-jogulamba-gadwal.db.gz"
+     }
+    },
+    {
+     "id": "kamareddy",
+     "name": "Kamareddy",
+     "name_te": "కామారెడ్డి",
+     "bbox": [
+      77.519,
+      18.0678,
+      78.5693,
+      18.5654
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.519,
+         18.0678,
+         78.5693,
+         18.5654
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1683
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-kamareddy.tar.gz",
+      "bytes": 2619006,
+      "sha256": "ab0063881741c8a561b6493c605c55cc7a3dfacb89a2faca57fb4fedb266abb4",
+      "tiles": 13,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-kamareddy.tar.gz"
+     },
+     "search": {
+      "file": "search-kamareddy.db.gz",
+      "bytes": 74470,
+      "sha256": "aa2531be4d77ef9c63a1393a93228c9c77e4d2018b80a8146ef0b3b33a28221c",
+      "places": 1514,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-kamareddy.db.gz"
+     }
+    },
+    {
+     "id": "karimnagar",
+     "name": "Karimnagar",
+     "name_te": "కరీంనగర్",
+     "bbox": [
+      78.9496,
+      18.1321,
+      79.5803,
+      18.6831
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.9496,
+         18.1321,
+         79.5803,
+         18.6831
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1094
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-karimnagar.tar.gz",
+      "bytes": 5876507,
+      "sha256": "2465e6353c9752f86e7a6b08f2b050b4fe9add189cca7540324cc8ae24f0c8f4",
+      "tiles": 9,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-karimnagar.tar.gz"
+     },
+     "search": {
+      "file": "search-karimnagar.db.gz",
+      "bytes": 67806,
+      "sha256": "d9088775467fb07f823f1002853ac6894dffca856b798304107a28966524296d",
+      "places": 1194,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-karimnagar.db.gz"
+     }
+    },
+    {
+     "id": "khammam",
+     "name": "Khammam",
+     "name_te": "ఖమ్మం",
+     "bbox": [
+      79.8013,
+      16.7679,
+      80.9265,
+      17.5779
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         79.8013,
+         16.7679,
+         80.9265,
+         17.5779
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 2835
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-khammam.tar.gz",
+      "bytes": 4769223,
+      "sha256": "e3657eb0dd53db632273ef38868183d75222c93baec7ab5d907d885db2329760",
+      "tiles": 15,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-khammam.tar.gz"
+     },
+     "search": {
+      "file": "search-khammam.db.gz",
+      "bytes": 188215,
+      "sha256": "3591328122f5d85cb353f7e648240bd9f9091487dc66773cdfcad87e87041894",
+      "places": 3592,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-khammam.db.gz"
+     }
+    },
+    {
+     "id": "kumuram-bheem-asifabad",
+     "name": "Kumuram Bheem Asifabad",
+     "name_te": "కుమురం భీం ఆసిఫాబాద్",
+     "bbox": [
+      78.8002,
+      19.0506,
+      79.9797,
+      19.6172
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.8002,
+         19.0506,
+         79.9797,
+         19.6172
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 2075
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-kumuram-bheem-asifabad.tar.gz",
+      "bytes": 623326,
+      "sha256": "b07d13275a22112b94b0556828299c7cca43ff468e423a668260b4beed584957",
+      "tiles": 15,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-kumuram-bheem-asifabad.tar.gz"
+     },
+     "search": {
+      "file": "search-kumuram-bheem-asifabad.db.gz",
+      "bytes": 63200,
+      "sha256": "96d4240942c75965c59fd26c34c5d8e77b9a5f4fa4fc60ac9543e9a7a4f4d739",
+      "places": 1326,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-kumuram-bheem-asifabad.db.gz"
+     }
+    },
+    {
+     "id": "mahabubabad",
+     "name": "Mahabubabad",
+     "name_te": "మహబూబాబాద్",
+     "bbox": [
+      79.5126,
+      17.3212,
+      80.3232,
+      18.1064
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         79.5126,
+         17.3212,
+         80.3232,
+         18.1064
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 2007
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-mahabubabad.tar.gz",
+      "bytes": 2882715,
+      "sha256": "36d8ad42fc96f10c32b601a402fecde2a82ab413c348f3141a1c974ed7e9484d",
+      "tiles": 13,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-mahabubabad.tar.gz"
+     },
+     "search": {
+      "file": "search-mahabubabad.db.gz",
+      "bytes": 59319,
+      "sha256": "8b649c1de630906ae3ce921ce75bb48ed76e2b7f969e6a6db0517a507d90866f",
+      "places": 1057,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-mahabubabad.db.gz"
+     }
+    },
+    {
+     "id": "mahabubnagar",
+     "name": "Mahabubnagar",
+     "name_te": "మహబూబ్ నగర్",
+     "bbox": [
+      77.6749,
+      16.3784,
+      78.3715,
+      17.0144
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.6749,
+         16.3784,
+         78.3715,
+         17.0144
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1390
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-mahabubnagar.tar.gz",
+      "bytes": 2996166,
+      "sha256": "0e2abf2e876e025bc3d20d0a00e2afef81745a722fa3552700626c7ae28f3296",
+      "tiles": 11,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-mahabubnagar.tar.gz"
+     },
+     "search": {
+      "file": "search-mahabubnagar.db.gz",
+      "bytes": 97036,
+      "sha256": "87d15f165ec5c60c719cba487358040f89af090cc9ddc6d75f50d2ac50d54fdb",
+      "places": 1762,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-mahabubnagar.db.gz"
+     }
+    },
+    {
+     "id": "mancherial",
+     "name": "Mancherial",
+     "name_te": "మంచిర్యాల",
+     "bbox": [
+      78.8775,
+      18.6718,
+      79.9614,
+      19.2892
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.8775,
+         18.6718,
+         79.9614,
+         19.2892
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 2092
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-mancherial.tar.gz",
+      "bytes": 1326024,
+      "sha256": "e4575217ac04ff18bdd971fe6f49510b45ba7d3d540bb53a48847a67c6c46c15",
+      "tiles": 13,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-mancherial.tar.gz"
+     },
+     "search": {
+      "file": "search-mancherial.db.gz",
+      "bytes": 71949,
+      "sha256": "c90520c30acc95945f6256d0dfafb965c7a553cdcf6850b6b0cd30783471422d",
+      "places": 1378,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-mancherial.db.gz"
+     }
+    },
+    {
+     "id": "medak",
+     "name": "Medak",
+     "name_te": "మెదక్",
+     "bbox": [
+      77.7945,
+      17.6596,
+      78.5893,
+      18.2155
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.7945,
+         17.6596,
+         78.5893,
+         18.2155
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1411
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-medak.tar.gz",
+      "bytes": 7609539,
+      "sha256": "ef47be2c99419bfd6db3abf65361b9676d2aed6d35863e85a91c611f1b32814b",
+      "tiles": 11,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-medak.tar.gz"
+     },
+     "search": {
+      "file": "search-medak.db.gz",
+      "bytes": 82914,
+      "sha256": "0d23442c7c6b2c1496bd1c11b9ba1f9709bb0861de2243bfe420f9793bbe9c8a",
+      "places": 1687,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-medak.db.gz"
+     }
+    },
+    {
+     "id": "medchal-malkajgiri",
+     "name": "Medchal–Malkajgiri",
+     "name_te": "మేడ్చల్-మల్కాజ్‌గిరి",
+     "bbox": [
+      78.348,
+      17.3615,
+      78.7601,
+      17.7085
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.348,
+         17.3615,
+         78.7601,
+         17.7085
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 517
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-medchal-malkajgiri.tar.gz",
+      "bytes": 24253520,
+      "sha256": "ab957b1bde3a6514547cf89099fcd07f106ecd059a33ca57a2a1eeb83bfc47d9",
+      "tiles": 5,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-medchal-malkajgiri.tar.gz"
+     },
+     "search": {
+      "file": "search-medchal-malkajgiri.db.gz",
+      "bytes": 495864,
+      "sha256": "c1f934a19e9f0ad9c34774332f1afb3817fe23b9a4cca64fa4c39f6a5b940998",
+      "places": 9152,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-medchal-malkajgiri.db.gz"
+     }
+    },
+    {
+     "id": "mulugu",
+     "name": "Mulugu",
+     "name_te": "ములుగు",
+     "bbox": [
+      79.8148,
+      17.9962,
+      80.7903,
+      18.6329
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         79.8148,
+         17.9962,
+         80.7903,
+         18.6329
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1941
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-mulugu.tar.gz",
+      "bytes": 1158127,
+      "sha256": "c27f53dc2b9a520ad945a0d9c21ea1e72994959237c3194b74463780fc3e67e7",
+      "tiles": 13,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-mulugu.tar.gz"
+     },
+     "search": {
+      "file": "search-mulugu.db.gz",
+      "bytes": 37887,
+      "sha256": "9200088df64a2ce84ebfe96f87521db01ac9ade797482b0df78a783be83bc849",
+      "places": 702,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-mulugu.db.gz"
+     }
+    },
+    {
+     "id": "nagarkurnool",
+     "name": "Nagarkurnool",
+     "name_te": "నాగర్ కర్నూల్",
+     "bbox": [
+      78.1008,
+      16.0005,
+      79.2329,
+      16.8306
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.1008,
+         16.0005,
+         79.2329,
+         16.8306
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 2904
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-nagarkurnool.tar.gz",
+      "bytes": 1803930,
+      "sha256": "3b02e03c43a843b10b0dcc3cec2c8f950d628a5a159cbce7f0381acebcaa4b2b",
+      "tiles": 16,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-nagarkurnool.tar.gz"
+     },
+     "search": {
+      "file": "search-nagarkurnool.db.gz",
+      "bytes": 67080,
+      "sha256": "70fc045060608f2bc61eb45a7d60e44b3b7d9a050f6c8261730395e97055c7a7",
+      "places": 1258,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-nagarkurnool.db.gz"
+     }
+    },
+    {
+     "id": "nalgonda",
+     "name": "Nalgonda",
+     "name_te": "నల్లగొండ",
+     "bbox": [
+      78.6153,
+      16.3557,
+      79.702,
+      17.36
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.6153,
+         16.3557,
+         79.1586,
+         17.36
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1775
+       },
+       {
+        "bbox": [
+         79.1586,
+         16.3557,
+         79.702,
+         17.36
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1739
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-nalgonda.tar.gz",
+      "bytes": 6109738,
+      "sha256": "e57f90d38acc2bc2ebb314ddfffd6d625fff8f8725e4a8978031c853e8c4b9e4",
+      "tiles": 20,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-nalgonda.tar.gz"
+     },
+     "search": {
+      "file": "search-nalgonda.db.gz",
+      "bytes": 125667,
+      "sha256": "d2ed4fb2e0457be19e56038dc0e5188092b783565786a06d8217fcd3b83e9751",
+      "places": 2375,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-nalgonda.db.gz"
+     }
+    },
+    {
+     "id": "narayanpet",
+     "name": "Narayanpet",
+     "name_te": "నారాయణపేట",
+     "bbox": [
+      77.2366,
+      16.3394,
+      77.7984,
+      17.0615
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.2366,
+         16.3394,
+         77.7984,
+         17.0615
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1324
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-narayanpet.tar.gz",
+      "bytes": 1394962,
+      "sha256": "959aed83febd1daa049bb7dfcb806c88ce6f4a6e4aeb7037c6d6c8e6f5f020c3",
+      "tiles": 12,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-narayanpet.tar.gz"
+     },
+     "search": {
+      "file": "search-narayanpet.db.gz",
+      "bytes": 35674,
+      "sha256": "78e3910dd9ca410cd8966f4a4ea0b45c97bda798d4cc536b39b56b626496249b",
+      "places": 658,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-narayanpet.db.gz"
+     }
+    },
+    {
+     "id": "nirmal",
+     "name": "Nirmal",
+     "name_te": "నిర్మల్",
+     "bbox": [
+      77.7606,
+      18.8445,
+      78.9524,
+      19.3383
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.7606,
+         18.8445,
+         78.9524,
+         19.3383
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1931
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-nirmal.tar.gz",
+      "bytes": 1729825,
+      "sha256": "a1f3ca1d4fe4b08dd2ae0058535f4eaaf49f53b7eb7dc90ca9a09b685f5f89cd",
+      "tiles": 14,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-nirmal.tar.gz"
+     },
+     "search": {
+      "file": "search-nirmal.db.gz",
+      "bytes": 71274,
+      "sha256": "c629bc595761fbab7292e25900e7057a4a475c0dcd47e9395804d0bbc13e29d1",
+      "places": 1448,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-nirmal.db.gz"
+     }
+    },
+    {
+     "id": "nizamabad",
+     "name": "Nizamabad",
+     "name_te": "నిజామాబాదు",
+     "bbox": [
+      77.7286,
+      18.434,
+      78.6409,
+      19.0158
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.7286,
+         18.434,
+         78.6409,
+         19.0158
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1712
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-nizamabad.tar.gz",
+      "bytes": 3831851,
+      "sha256": "f9093b60b28c2fdbcc07455ed9a82fca2f0474a24b510bcd7613548d0d7d9f7e",
+      "tiles": 15,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-nizamabad.tar.gz"
+     },
+     "search": {
+      "file": "search-nizamabad.db.gz",
+      "bytes": 106236,
+      "sha256": "6789f2874dee5984fc701f4717e2c3028d9a08dba342d5883ee3dae526cad7e9",
+      "places": 2063,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-nizamabad.db.gz"
+     }
+    },
+    {
+     "id": "peddapalli",
+     "name": "Peddapalli",
+     "name_te": "పెద్దపల్లి",
+     "bbox": [
+      79.1121,
+      18.3855,
+      79.8327,
+      18.8559
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         79.1121,
+         18.3855,
+         79.8327,
+         18.8559
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1134
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-peddapalli.tar.gz",
+      "bytes": 4163822,
+      "sha256": "7a60bd2ea220c8304874545c5c5a05915332228370d81d4077d052f416b5afc7",
+      "tiles": 10,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-peddapalli.tar.gz"
+     },
+     "search": {
+      "file": "search-peddapalli.db.gz",
+      "bytes": 72414,
+      "sha256": "411c6eb13e5b86ea55c988b8a52b854056d405d5c4bdaf88702b6abb79e129f7",
+      "places": 1374,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-peddapalli.db.gz"
+     }
+    },
+    {
+     "id": "rajanna-sircilla",
+     "name": "Rajanna Sircilla",
+     "name_te": "రాజన్న సిరిసిల్ల",
+     "bbox": [
+      78.5208,
+      18.2138,
+      79.0267,
+      18.6915
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.5208,
+         18.2138,
+         79.0267,
+         18.6915
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 828
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-rajanna-sircilla.tar.gz",
+      "bytes": 3378889,
+      "sha256": "4e7c628edb81399998572b873771bba978e9c2195aa8fb39064d8d39df78b7c5",
+      "tiles": 7,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-rajanna-sircilla.tar.gz"
+     },
+     "search": {
+      "file": "search-rajanna-sircilla.db.gz",
+      "bytes": 44437,
+      "sha256": "10b06590f287ad7117366335aa5fd592653b1f36d9ca8ab908c9c582a15ae6b4",
+      "places": 770,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-rajanna-sircilla.db.gz"
+     }
+    },
+    {
+     "id": "ranga-reddy",
+     "name": "Ranga Reddy",
+     "name_te": "రంగారెడ్డి",
+     "bbox": [
+      77.9219,
+      16.7442,
+      78.844,
+      17.5227
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.9219,
+         16.7442,
+         78.844,
+         17.5227
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 2256
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-ranga-reddy.tar.gz",
+      "bytes": 28101168,
+      "sha256": "ea4cde9306f8b4213f3938b93a94b64292484e1d8c9422dea7d15b19d12fd499",
+      "tiles": 17,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-ranga-reddy.tar.gz"
+     },
+     "search": {
+      "file": "search-ranga-reddy.db.gz",
+      "bytes": 575512,
+      "sha256": "f8c9b5e912c1bb39cdc2c35e67f420e6585a9ddf6fb0f23f6d92545d8c76ff66",
+      "places": 10540,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-ranga-reddy.db.gz"
+     }
+    },
+    {
+     "id": "sangareddy",
+     "name": "Sangareddy",
+     "name_te": "సంగారెడ్డి",
+     "bbox": [
+      77.4445,
+      17.4279,
+      78.4499,
+      18.3093
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.4445,
+         17.4279,
+         78.4499,
+         18.3093
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 2744
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-sangareddy.tar.gz",
+      "bytes": 15576210,
+      "sha256": "bea4e73ca41dd5a0d77a3cde9a956fbd75526851b808d24b449b21af4dad304c",
+      "tiles": 14,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-sangareddy.tar.gz"
+     },
+     "search": {
+      "file": "search-sangareddy.db.gz",
+      "bytes": 162564,
+      "sha256": "8b90bf600d7b4986e24eed2a786ecd591b0275c04f94baf96a285f146c752f3d",
+      "places": 3315,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-sangareddy.db.gz"
+     }
+    },
+    {
+     "id": "siddipet",
+     "name": "Siddipet",
+     "name_te": "సిద్ధిపేట",
+     "bbox": [
+      78.4929,
+      17.6673,
+      79.3034,
+      18.3442
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.4929,
+         17.6673,
+         79.3034,
+         18.3442
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1720
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-siddipet.tar.gz",
+      "bytes": 11051306,
+      "sha256": "f3fd6268e668280e4c4dace73e6a5948513cf1eded4e36dfa8e7b4aa1590f3e7",
+      "tiles": 13,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-siddipet.tar.gz"
+     },
+     "search": {
+      "file": "search-siddipet.db.gz",
+      "bytes": 95452,
+      "sha256": "6d7830868d86432a47ec96495527b04df624740cc1ff5830c40b3731edd6f86a",
+      "places": 1877,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-siddipet.db.gz"
+     }
+    },
+    {
+     "id": "suryapet",
+     "name": "Suryapet",
+     "name_te": "సూర్యాపేట",
+     "bbox": [
+      79.3605,
+      16.6314,
+      80.0731,
+      17.5291
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         79.3605,
+         16.6314,
+         80.0731,
+         17.5291
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 2090
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-suryapet.tar.gz",
+      "bytes": 4432704,
+      "sha256": "9f5802c8e140c1ed152dd8fae27d83024731b3e3c2e24e65420f685c075ff9e1",
+      "tiles": 14,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-suryapet.tar.gz"
+     },
+     "search": {
+      "file": "search-suryapet.db.gz",
+      "bytes": 92230,
+      "sha256": "b53880208178ee22970e32144166d642c9d8dd9984a55b5d2f88c142aa8d3901",
+      "places": 1657,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-suryapet.db.gz"
+     }
+    },
+    {
+     "id": "vikarabad",
+     "name": "Vikarabad",
+     "name_te": "వికారాబాదు",
+     "bbox": [
+      77.3618,
+      16.9016,
+      78.0718,
+      17.6387
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.3618,
+         16.9016,
+         78.0718,
+         17.6387
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1653
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-vikarabad.tar.gz",
+      "bytes": 2448092,
+      "sha256": "d1b1d31fdcf1dd5bd8edd8d62bdf48db8a907b6a17888292ca7a5e1e355a3fce",
+      "tiles": 13,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-vikarabad.tar.gz"
+     },
+     "search": {
+      "file": "search-vikarabad.db.gz",
+      "bytes": 89433,
+      "sha256": "ac6e2014730f4b0e44bf3d512ad601028037f4c94f7c38c4c8e4ec87a78e1503",
+      "places": 1749,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-vikarabad.db.gz"
+     }
+    },
+    {
+     "id": "wanaparthy",
+     "name": "Wanaparthy",
+     "name_te": "వనపర్తి",
+     "bbox": [
+      77.6572,
+      15.9432,
+      78.3126,
+      16.627
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         77.6572,
+         15.9432,
+         78.3126,
+         16.627
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1418
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-wanaparthy.tar.gz",
+      "bytes": 1968731,
+      "sha256": "7598509d8bc8143b63bd0c3c8098ed9e5dc8e137b55525b26294f521f77bfd78",
+      "tiles": 11,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-wanaparthy.tar.gz"
+     },
+     "search": {
+      "file": "search-wanaparthy.db.gz",
+      "bytes": 49116,
+      "sha256": "b6f087ad6a14690d13af21ef11ed44fcb91dac26c2ee265d87a524f7620f5339",
+      "places": 860,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-wanaparthy.db.gz"
+     }
+    },
+    {
+     "id": "warangal",
+     "name": "Warangal",
+     "name_te": "వరంగల్",
+     "bbox": [
+      79.4795,
+      17.6177,
+      80.0413,
+      18.1175
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         79.4795,
+         17.6177,
+         80.0413,
+         18.1175
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 910
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-warangal.tar.gz",
+      "bytes": 5389347,
+      "sha256": "2a8d69645172133e63f5f8b7a0b548ea7087490854d1fd80fb9cb9b3f4839305",
+      "tiles": 10,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-warangal.tar.gz"
+     },
+     "search": {
+      "file": "search-warangal.db.gz",
+      "bytes": 92848,
+      "sha256": "dd42a12c4e2076ef32b411f7c4dccf425c98d57ac5b521fe4442c618415427aa",
+      "places": 1791,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-warangal.db.gz"
+     }
+    },
+    {
+     "id": "yadadri-bhuvanagiri",
+     "name": "Yadadri Bhuvanagiri",
+     "name_te": "యాదాద్రి భువనగిరి",
+     "bbox": [
+      78.6826,
+      17.0437,
+      79.4581,
+      17.8127
+     ],
+     "map": {
+      "parts": [
+       {
+        "bbox": [
+         78.6826,
+         17.0437,
+         79.4581,
+         17.8127
+        ],
+        "minz": 5,
+        "maxz": 14,
+        "tiles": 1958
+       }
+      ]
+     },
+     "routing": {
+      "file": "routing-yadadri-bhuvanagiri.tar.gz",
+      "bytes": 14506397,
+      "sha256": "19b9e64ec57bf413e5dbfe344f30c047c28463d90a40bef62587ffa1d1374202",
+      "tiles": 12,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/routing-yadadri-bhuvanagiri.tar.gz"
+     },
+     "search": {
+      "file": "search-yadadri-bhuvanagiri.db.gz",
+      "bytes": 87170,
+      "sha256": "8e1a595299343eb73736611e6c3bafe0a3e741594294a7976b73c06de9195012",
+      "places": 1676,
+      "url": "https://github.com/siddhartha078/misfitx-transit-data/releases/download/state-telangana-2026.12/search-yadadri-bhuvanagiri.db.gz"
+     }
+    }
+   ]
+  }
+ }
+}

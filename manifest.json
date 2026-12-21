@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "repo": "siddhartha078/misfitx-transit-data",
- "checked": "2026-12-14T09:33:45+00:00",
+ "checked": "2026-12-21T00:27:43+00:00",
  "about": "Offline data for misfitx's transit. Packs: ODbL 1.0, © OpenStreetMap contributors; bus timetable © TGSRTC / reclaim.city (ODbL 1.0).",
  "states": {
   "telangana": {
